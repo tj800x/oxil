@@ -17,6 +17,8 @@ mod grammar_schema_mask;
 mod grammar_tests;
 mod grammar_tool;
 mod grammar_types;
+#[cfg(test)]
+mod grammar_ws_tests;
 mod hot_pool;
 mod hot_prefill;
 mod media_cache;
